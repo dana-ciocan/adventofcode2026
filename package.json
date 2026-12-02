@@ -1,0 +1,26 @@
+{
+  "name": "adventofcode2026",
+  "version": "1.0.0",
+  "description": "Dana's Advent of Code 2026",
+  "type": "module",
+  "scripts": {
+    "test": "vitest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dana-ciocan/adventofcode2026.git"
+  },
+  "keywords": [
+    "advent-of-code"
+  ],
+  "author": "Dana Ciocan",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/dana-ciocan/adventofcode2026/issues"
+  },
+  "homepage": "https://github.com/dana-ciocan/adventofcode2026#readme",
+  "devDependencies": {
+    "prettier": "^3.4.2",
+    "vitest": "^2.1.8"
+  }
+}
