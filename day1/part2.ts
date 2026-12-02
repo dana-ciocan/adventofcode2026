@@ -1,4 +1,22 @@
-import { calculateRotations } from './calculateRotationsFancyAlgo.ts';
-import rotations from './part1-rotations.json' with { type: 'json' };
+import containers from './part1-input.json' with { type: 'json' };
 
-console.log(calculateRotations(rotations));
+const containerMap: Record<number, number> = {};
+
+for (const container of containers) {
+  containerMap[container] = (containerMap[container] || 0) + 1;
+}
+
+const sortedContainerMap = Object.entries(containerMap).sort(
+  ([a], [b]) => Number(containerMap[a]) - Number(containerMap[b]),
+);
+
+const mostCommonContainerIds = sortedContainerMap
+  .slice(0, 3)
+  .flatMap(([container, count]) => container);
+
+console.log(
+  mostCommonContainerIds.reduce(
+    (product, container) => product * Number(container),
+    1,
+  ),
+);
